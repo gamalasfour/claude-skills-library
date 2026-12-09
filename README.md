@@ -10,6 +10,7 @@ No build step. No SDK. Copy a skill folder and Claude can use it.
 |---|---|
 | [claude-prompt-optimizer](skills/claude-prompt-optimizer/) | Turns any vague, long, or generic prompt into a short, high-performing Claude prompt. Built on Anthropic's official prompting guidance + the Prompt Pyramid (Goal, Research, Interview, Example). |
 | [claude-results-booster](skills/claude-results-booster/) | Makes any Claude answer much better before it is delivered: understand the real goal, draft, critique it like a reviewer, fix it, and deliver only the verified version. |
+| [claude-max](skills/claude-max/) | **Flagship — both in one.** Optimizes the prompt first, then verifies the output before delivery. Install this one skill for the full workflow. |
 
 More skills coming — each one solves one real job, with examples.
 
@@ -21,7 +22,10 @@ Copy the skill folder into your personal skills directory:
 
 ```bash
 # macOS / Linux
-cp -r skills/claude-prompt-optimizer ~/.claude/skills/
+cp -r skills/claude-max ~/.claude/skills/  # flagship: both skills in one
+# or install one only:
+# cp -r skills/claude-prompt-optimizer ~/.claude/skills/
+# cp -r skills/claude-results-booster ~/.claude/skills/
 
 # Or per-project (only this project, shared with the team via git)
 cp -r skills/claude-prompt-optimizer .claude/skills/
