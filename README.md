@@ -9,6 +9,7 @@ No build step. No SDK. Copy a skill folder and Claude can use it.
 | Skill | What it does |
 |---|---|
 | [claude-prompt-optimizer](skills/claude-prompt-optimizer/) | Turns any vague, long, or generic prompt into a short, high-performing Claude prompt. Built on Anthropic's official prompting guidance + the Prompt Pyramid (Goal, Research, Interview, Example). |
+| [claude-results-booster](skills/claude-results-booster/) | Makes any Claude answer much better before it is delivered: understand the real goal, draft, critique it like a reviewer, fix it, and deliver only the verified version. |
 
 More skills coming — each one solves one real job, with examples.
 
